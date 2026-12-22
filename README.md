@@ -27,7 +27,7 @@ This public repository contains player documentation, screenshots, a trailer and
 
 ## Trailer
 
-[Watch the Impreza trailer](https://mannetroll.github.io/gotlandgame/) with sound, directly in your browser on iPhone or desktop. Real 1080p game footage features roadside drive-bys at Kovik and Sanda, a close tracking shot, Kovik’s red huts and concrete quay, and the sea at Tofta. Recorded in the v0.1.5 world on macOS on 29 October 2026, with the car’s engine and coastal ambience. These locations and the Impreza are included in the current release.
+[Watch the Impreza trailer](https://mannetroll.github.io/gotlandgame/) with sound, directly in your browser on iPhone or desktop. Real 1080p game footage features roadside drive-bys at Kovik and Sanda, a close tracking shot, Kovik’s red huts and concrete quay, and the sea at Tofta. Recorded on macOS on 29 October 2026, with the car’s engine and coastal ambience. These locations and the Impreza are included in the current release.
 
 **Points of interest (POIs) on the G map**
 
@@ -46,28 +46,28 @@ Counts refer to map entries; some locations have more than one entry.
 
 ## Downloads
 
-**v0.1.5 now includes the `macOS.27` Kovik harbour improvements on macOS, Windows 10 and Windows 11.**
+**[Gotland World v1.0.0](https://github.com/mannetroll/gotlandgame/releases/tag/v1.0.0)** is available for macOS, Windows 10 and Windows 11.
 
 Download **every file for your platform** into the same folder and keep their names unchanged. GitHub's per-file limit requires multiple parts; the disk image or installer reads them together.
 
 | Platform | Download | Open after downloading all parts |
 |---|---|---|
-| macOS 12 or later, Apple Silicon | [Disk image](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-macOS-arm64.dmg) · [Part 2](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-macOS-arm64.002.dmgpart) · [Part 3](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-macOS-arm64.003.dmgpart) | The `.dmg` file |
-| Windows 10 22H2 (build 19045) or Windows 11, x64 | [Setup](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-Windows-x64-Setup.exe) · [Data 1](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-Windows-x64-Setup-1.bin) · [Data 2](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-Windows-x64-Setup-2.bin) · [Data 3](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/GotlandWorld-v0.1.5-Windows-x64-Setup-3.bin) | The `Setup.exe` file |
+| macOS 12 or later, Apple Silicon | [Disk image](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-macOS-arm64.dmg) · [Part 2](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-macOS-arm64.002.dmgpart) · [Part 3](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-macOS-arm64.003.dmgpart) | The `.dmg` file |
+| Windows 10 22H2 (build 19045) or Windows 11, x64 | [Setup](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-Windows-x64-Setup.exe) · [Data 1](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-Windows-x64-Setup-1.bin) · [Data 2](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-Windows-x64-Setup-2.bin) · [Data 3](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/GotlandWorld-v1.0.0-Windows-x64-Setup-3.bin) | The `Setup.exe` file |
 
-[SHA-256 checksums](https://github.com/mannetroll/gotlandgame/releases/download/v0.1.5/SHA256SUMS) cover both platforms. See [installation instructions](INSTALL.md) for verification and first-launch details. Allow at least 18 GB free while downloading and installing. No Unity Editor, .NET installation, account or geographic downloads are required to play.
+[SHA-256 checksums](https://github.com/mannetroll/gotlandgame/releases/download/v1.0.0/SHA256SUMS) cover both platforms. See [installation instructions](INSTALL.md) for verification and first-launch details. Allow at least 18 GB free while downloading and installing. No Unity Editor, .NET installation, account or geographic downloads are required to play.
 
 Use the named game files under **Releases → Assets**. GitHub's automatic **Source code (zip/tar.gz)** links contain only this documentation repository; they are not game downloads.
 
 | Package | Complete download | Installed size |
 |---|---:|---:|
-| macOS Apple Silicon | 5.150 GB | 5.513 GB |
-| Windows x64 | 5.135 GB | 5.563 GB |
+| macOS Apple Silicon | 5.400 GB | 5.827 GB |
+| Windows x64 | 5.383 GB | 5.914 GB |
 
 Sizes use decimal GB. When downloading an update, replace **all parts**
 for that platform together; do not mix old and new files.
 
-## New in v0.1.5
+## Scenery improvements
 
 - Improved residential roof outlines and heights across Gotland, using mapped outlines and laser measurements where supported.
 - Corrected Hemse church's tower and spire connection.
